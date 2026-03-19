@@ -1,0 +1,8 @@
+{
+  "name": "VarnaFlow",
+  "description": "A cross-platform design engine blending Canva's ease with Figma's professional controls, optimized for Indic scripts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
